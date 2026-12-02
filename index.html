@@ -5,156 +5,144 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Арчинский язык и народ</title>
 <style>
-body{font-family:Arial,sans-serif;background:#f0f4f8;color:#1e293b;line-height:1.6;margin:0;padding:0}
-header{background:linear-gradient(135deg,#1e3a5f,#2c5282);color:#fff;padding:32px 16px;text-align:center}
-header h1{margin:0 0 8px;font-size:26px}
-header p{margin:0 auto;max-width:680px;font-size:15px;color:#e2e8f0}
-nav{background:#152a45;padding:10px;text-align:center}
-nav a{color:#fff;text-decoration:none;margin:3px 6px;font-size:13px;display:inline-block;padding:4px 8px;background:#1e3a5f;border-radius:4px}
-.container{max-width:840px;margin:20px auto;padding:0 12px}
-.card{background:#fff;border:1px solid #d8e1eb;border-radius:8px;padding:20px;margin-bottom:20px}
-h2{color:#1e3a5f;font-size:20px;margin-top:0;border-bottom:2px solid #e2e8f0;padding-bottom:8px}
-h3{color:#2c5282;font-size:17px;margin:18px 0 8px}
-table{width:100%;border-collapse:collapse;margin-top:10px}
-th,td{border:1px solid #cbd5e1;padding:9px;text-align:left;font-size:14px}
-th{background:#eef3f8;color:#1e3a5f}
-ul{padding-left:20px;margin:8px 0 0}
-li{margin-bottom:8px;font-size:15px}
-.box{background:#f8fafc;border-left:4px solid #2c5282;padding:12px 15px;margin-top:14px;font-size:14px}
-.img-box{margin:16px 0 8px;text-align:center;background:#f8fafc;border:1px solid #dbe4ee;border-radius:8px;padding:10px}
-.img-box svg{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:4px}
-.cap{font-size:12px;color:#475569;margin-top:8px;font-style:italic}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
-.tag{background:#eef3f8;color:#1e3a5f;border:1px solid #cbd5e1;padding:5px 12px;border-radius:16px;font-size:13px;font-weight:bold}
-.sources{background:#e2e8f0;border:2px solid #94a3b8;border-radius:8px;padding:20px;margin-bottom:24px}
-.sources h2{border-bottom:1px solid #94a3b8;font-size:18px}
-.sources ul{list-style:disc;padding-left:20px}
-.sources a{color:#1e3a5f;font-weight:bold}
-footer{background:#152a45;color:#e2e8f0;text-align:center;padding:16px;font-size:13px}
+body{font-family:Arial,sans-serif;background:#f0f4f8;color:#1e293b;line-height:1.6;margin:0}
+header{background:#1e3a5f;color:#fff;padding:28px 15px;text-align:center}
+header h1{margin:0 0 8px;font-size:25px}
+nav{background:#152a45;padding:8px;text-align:center}
+nav a{color:#fff;text-decoration:none;margin:3px;font-size:13px;display:inline-block;padding:4px 8px;background:#2c5282;border-radius:4px}
+.box{max-width:820px;margin:18px auto;padding:0 12px}
+.card{background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:18px;margin-bottom:18px}
+h2{color:#1e3a5f;font-size:19px;margin:0 0 10px;border-bottom:2px solid #e2e8f0;padding-bottom:6px}
+h3{color:#2c5282;font-size:16px;margin:14px 0 6px}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #cbd5e1;padding:8px;text-align:left;font-size:14px}
+th{background:#eef3f8}
+ul{padding-left:18px;margin:6px 0}
+li{margin-bottom:6px;font-size:14px}
+.pic{margin:14px 0;text-align:center;background:#f8fafc;border:1px solid #dbe4ee;border-radius:6px;padding:8px}
+.pic svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.cap{font-size:12px;color:#475569;margin-top:6px;font-style:italic}
+.src{background:#e2e8f0;border:2px solid #64748b;border-radius:8px;padding:18px;margin-bottom:20px}
+footer{background:#152a45;color:#fff;text-align:center;padding:14px;font-size:13px}
 </style>
 </head>
 <body>
-
 <header>
 <h1>Арчинский язык и народ</h1>
-<p>Подробный проект о культуре, быте, ремёслах, верованиях и уникальной грамматике горского народа Дагестана</p>
+<p>Культура, быт, ремёсла, традиции и грамматика редкого народа Дагестана</p>
 </header>
-
 <nav>
-<a href="#people">Народ и 7 сёл</a>
-<a href="#russian">Русский язык</a>
-<a href="#economy">Занятия и ремёсла</a>
-<a href="#traditions">Вера и обряды</a>
-<a href="#language">Язык и грамматика</a>
-<a href="#sources">Источники</a>
+<a href="#s1">Народ и сёла</a>
+<a href="#s2">Быт и ремёсла</a>
+<a href="#s3">Вера и обряды</a>
+<a href="#s4">Язык и грамматика</a>
+<a href="#s5">Источники</a>
 </nav>
-
-<div class="container">
+<div class="box">
 
 <div class="card">
 <h2>Краткая справка</h2>
 <table>
 <tr><th>Характеристика</th><th>Описание</th></tr>
-<tr><td><strong>Самоназвание</strong></td><td>Аршишттиб (народ) / Аршаттен чӏат (язык)</td></tr>
-<tr><td><strong>Языковая семья</strong></td><td>Нахско-дагестанская (лезгинская ветвь)</td></tr>
-<tr><td><strong>Диалекты</strong></td><td>Отсутствуют — язык строго монодиалектный</td></tr>
-<tr><td><strong>Где проживают</strong></td><td>Конгломерат из 7 сёл Арчиб (Чародинский район, Дагестан)</td></tr>
-<tr><td><strong>Носителей по России</strong></td><td>1 435 носителей языка (всего арчинцев по переписи 2021 г. — 1 693 чел.)</td></tr>
-<tr><td><strong>Вероисповедание</strong></td><td>Ислам суннитского толка (шафиитский мазхаб)</td></tr>
-<tr><td><strong>Письменность</strong></td><td>Бесписьменный (научный кириллический алфавит с 2006 г.)</td></tr>
+<tr><td><b>Самоназвание</b></td><td>Аршишттиб (народ) / Аршаттен чӏат (язык)</td></tr>
+<tr><td><b>Семья и диалекты</b></td><td>Нахско-дагестанская (лезгинская ветвь). Строго монодиалектный (без диалектов)</td></tr>
+<tr><td><b>Расселение</b></td><td>Конгломерат 7 сёл Арчиб (Чародинский район, Дагестан)</td></tr>
+<tr><td><b>Носители в России</b></td><td>1 435 носителей языка (всего арчинцев по переписи 2021 г. — 1 693 чел.)</td></tr>
+<tr><td><b>Вероисповедание</b></td><td>Ислам суннитского толка (шафиитский мазхаб)</td></tr>
 </table>
 </div>
 
-<div class="card" id="people">
-<h2>1. Арчинский народ и конгломерат сёл Арчиб</h2>
-<p><strong>Арчинцы</strong> — малочисленный коренной народ высокогорного Дагестана, веками живший в изолированной котловине в верховьях реки Хатар на высоте около 2000 метров над уровнем моря. Труднодоступные горы и обычай заключать браки внутри своей общины помогли сохранить самобытный язык, несмотря на окружение аварских и лакских сёл.</p>
-<p>По Всероссийской переписи населения 2021 года, <strong>общая численность арчинцев в России составляет 1 693 человека</strong>, из них <strong>1 435 человек владеют родным языком</strong>. С учётом переселенцев в Махачкале и других городах численность этноса оценивается в 5–6 тысяч человек.</p>
-<p><strong>Арчиб — это конгломерат из семи близлежащих сёл и хуторов</strong>, объединённых в единую общину (джамаат):</p>
-<div class="tags">
-<span class="tag">Арчиб (центр)</span>
-<span class="tag">Хиттаб</span>
-<span class="tag">Качалиб</span>
-<span class="tag">Хилих</span>
-<span class="tag">Кесер</span>
-<span class="tag">Алчуниб</span>
-<span class="tag">Кубатль</span>
-</div>
+<div class="card" id="s1">
+<h2>1. Народ и конгломерат сёл Арчиб</h2>
+<p><b>Арчинцы</b> — коренной народ высокогорного Дагестана, живущий в долине реки Хатар на высоте около 2000 метров. Всего в России <b>1 693 арчинца</b>, из них <b>1 435 владеют родным языком</b>. <b>Арчиб — это конгломерат из семи сёл и хуторов:</b> Арчиб, Хиттаб, Качалиб, Хилих, Кесер, Алчуниб и Кубатль.</p>
 
-<div class="img-box">
-<svg width="720" height="220" viewBox="0 0 720 220" xmlns="http://w3.org">
-<rect width="720" height="220" fill="#dbeafe"/>
-<polygon points="0,220 110,45 230,220" fill="#94a3b8"/>
-<polygon points="160,220 340,20 520,220" fill="#64748b"/>
-<polygon points="430,220 600,40 720,220" fill="#94a3b8"/>
-<polygon points="340,20 305,65 328,58 340,72 355,58 375,65" fill="#fff"/>
-<path d="M0,155 Q200,130 360,155 T720,145 L720,220 L0,220 Z" fill="#4d7c5b"/>
-<path d="M310,150 Q355,170 330,220 L375,220 Q395,168 335,150 Z" fill="#2563eb"/>
-<g fill="#d97706" stroke="#451a03" stroke-width="1.5">
-<rect x="330" y="112" width="32" height="18"/>
-<rect x="250" y="120" width="24" height="15"/>
-<rect x="170" y="128" width="24" height="15"/>
-<rect x="90" y="136" width="22" height="14"/>
-<rect x="415" y="120" width="24" height="15"/>
-<rect x="495" y="128" width="24" height="15"/>
-<rect x="575" y="136" width="22" height="14"/>
+<div class="pic">
+<svg width="600" height="150" viewBox="0 0 600 150">
+<rect width="600" height="150" fill="#dbeafe"/>
+<polygon points="0,150 120,25 250,150" fill="#94a3b8"/>
+<polygon points="180,150 320,15 460,150" fill="#64748b"/>
+<polygon points="380,150 510,30 600,150" fill="#94a3b8"/>
+<rect y="105" width="600" height="45" fill="#4d7c5b"/>
+<g fill="#d97706" stroke="#000"><rect x="40" y="90" width="22" height="14"/><rect x="115" y="90" width="22" height="14"/><rect x="195" y="90" width="22" height="14"/><rect x="280" y="85" width="32" height="19"/><rect x="375" y="90" width="22" height="14"/><rect x="455" y="90" width="22" height="14"/><rect x="530" y="90" width="22" height="14"/></g>
+<g font-size="10" font-weight="bold" fill="#1e3a5f" text-anchor="middle">
+<text x="51" y="84">Хилих</text><text x="126" y="84">Качалиб</text><text x="206" y="84">Хиттаб</text><text x="296" y="79">Арчиб</text><text x="386" y="84">Кесер</text><text x="466" y="84">Алчуниб</text><text x="541" y="84">Кубатль</text>
 </g>
-<g font-family="Arial" font-size="11" font-weight="bold" fill="#1e3a5f" text-anchor="middle">
-<text x="346" y="106">Арчиб</text>
-<text x="262" y="114">Хиттаб</text>
-<text x="182" y="122">Качалиб</text>
-<text x="101" y="130">Хилих</text>
-<text x="427" y="114">Кесер</text>
-<text x="507" y="122">Алчуниб</text>
-<text x="586" y="130">Кубатль</text>
-</g>
-<text x="360" y="206" font-family="Arial" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Конгломерат 7 сёл Арчиба в долине реки Хатар (~2000 м над уровнем моря)</text>
+<text x="300" y="135" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Конгломерат 7 сёл Арчиба (~2000 м над уровнем моря)</text>
 </svg>
-<div class="cap">Иллюстрация 1: Расположение семи сёл арчинского конгломерата в горах Дагестана</div>
+<div class="cap">Иллюстрация 1: Семь сёл арчинского конгломерата в горах Дагестана</div>
 </div>
 
-<h3 id="russian">Почему арчинцы в основном пользуются русским языком</h3>
-<p>Дома и в кругу семьи арчинцы говорят на родном языке, но в обществе, учёбе и работе преимущественно используют <strong>русский язык</strong> (а старшее поколение также свободно владеет аварским). Причины этого:</p>
+<h3>Почему арчинцы в основном пользуются русским языком</h3>
 <ul>
-<li><strong>Отсутствие своей письменности и учебников:</strong> на арчинском языке не издаются книги, газеты и документы. В школе обучение идёт на русском языке, а как родной язык преподают аварский.</li>
-<li><strong>Язык межнационального общения:</strong> в многонациональном Дагестане русский язык объединяет жителей разных сёл и народов.</li>
-<li><strong>Образование, работа и интернет:</strong> для учёбы в вузах, работы в городах (Махачкале и др.) и использования интернета необходим русский язык.</li>
+<li><b>Нет письменности и учебников:</b> на арчинском языке не печатают книги и документы; в школе учатся на русском языке (а как родной изучают аварский).</li>
+<li><b>Межнациональное общение:</b> в многонациональном Дагестане русский язык связывает жителей разных сёл и народов.</li>
+<li><b>Учёба, работа и интернет:</b> для высшего образования, работы в городах (Махачкале и др.) и использования интернета необходим русский язык.</li>
 </ul>
 </div>
 
-<div class="card" id="economy">
+<div class="card" id="s2">
 <h2>2. Основные занятия, быт и ремёсла</h2>
-<p>Суровый высокогорный климат и альпийские луга определили хозяйственный уклад арчинцев:</p>
 <ul>
-<li><strong>Отгонное скотоводство (главным образом овцеводство):</strong> основное занятие народа веками. Летом отары пасли на горных лугах вокруг Арчиба, а на зиму перегоняли на равнинные пастбища. Также держали коров, быков и лошадей.</li>
-<li><strong>Террасное земледелие:</strong> на ступенчатых горных террасах выращивали ячмень, рожь, пшеницу, полбу, горох и картофель.</li>
-<li><strong>Пчеловодство и охота:</strong> летом занимались пчеловодством и сбором горных трав, зимой охотились на туров.</li>
-<li><strong>Жилище и кухня:</strong> строили двухэтажные каменные дома (сакли) уступами на склоне горы (1-й этаж — хлев, 2-й — жилой). Традиционная кухня — хинкал с чесночным соусом, чуду с творогом и мясом, овечий сыр, толокно и сушёное мясо.</li>
+<li><b>Отгонное скотоводство (овцеводство):</b> главное занятие веками. Летом овец пасли на альпийских лугах Арчиба, зимой перегоняли на равнину. Разводили также коров и лошадей.</li>
+<li><b>Земледелие и охота:</b> на горных террасах выращивали ячмень, рожь, пшеницу, полбу, горох и картофель; занимались пчеловодством и охотой на туров.</li>
+<li><b>Ткачество и изготовление паласов:</b> женщины пряли шерсть, красили её природными травами и корой, ткали безворсовые ковры — <i>паласы</i> с геометрическим узором, сукно, валяли войлок и вязали носки-джурабы.</li>
+<li><b>Резьба по дереву и камень:</b> мужчины вырезали посуду, мерки для зерна, детали ткацких станков, выделывали овчину для шуб и папах, строили двухэтажные каменные сакли (1-й этаж — хлев, 2-й — жилой).</li>
 </ul>
 
-<h3>Развитые ремёсла и промыслы</h3>
-<ul>
-<li><strong>Шерстяное ткачество и изготовление паласов:</strong> женщины пряли овечью шерсть, красили её природными травами и корой, ткали безворсовые ковры — <em>паласы</em> с геометрическим орнаментом, сукно, перемётные сумы, валяли войлок для бурок и вязали узорные шерстяные носки (джурабы).</li>
-<li><strong>Резьба по дереву:</strong> мужчины вырезали посуду, ковши, мерки для зерна, детали ткацких станков и украшали резьбой деревянные столбы и двери домов.</li>
-<li><strong>Обработка овчины и каменное зодчество:</strong> выделка овчин для шуб и папах, а также кладка каменных домов и арочных мостов без раствора.</li>
-</ul>
-
-<div class="img-box">
-<svg width="720" height="160" viewBox="0 0 720 160" xmlns="http://w3.org">
-<rect width="720" height="160" fill="#7f1d1d"/>
-<rect x="8" y="8" width="704" height="144" fill="none" stroke="#fde68a" stroke-width="4"/>
-<rect x="18" y="18" width="684" height="124" fill="none" stroke="#1e3a5f" stroke-width="6"/>
-<polygon points="140,30 195,80 140,130 85,80" fill="#d97706" stroke="#fde68a" stroke-width="3"/>
-<polygon points="140,54 168,80 140,106 112,80" fill="#1e3a5f"/>
-<polygon points="360,30 415,80 360,130 305,80" fill="#d97706" stroke="#fde68a" stroke-width="3"/>
-<polygon points="360,54 388,80 360,106 332,80" fill="#1e3a5f"/>
-<polygon points="580,30 635,80 580,130 525,80" fill="#d97706" stroke="#fde68a" stroke-width="3"/>
-<polygon points="580,54 608,80 580,106 552,80" fill="#1e3a5f"/>
-<line x1="250" y1="26" x2="250" y2="134" stroke="#fde68a" stroke-width="2" stroke-dasharray="6,4"/>
-<line x1="470" y1="26" x2="470" y2="134" stroke="#fde68a" stroke-width="2" stroke-dasharray="6,4"/>
+<div class="pic">
+<svg width="600" height="120" viewBox="0 0 600 120">
+<rect width="600" height="120" fill="#7f1d1d"/>
+<rect x="8" y="8" width="584" height="104" fill="none" stroke="#fde68a" stroke-width="3"/>
+<polygon points="120,20 170,60 120,100 70,60" fill="#d97706" stroke="#fde68a" stroke-width="2"/>
+<polygon points="120,38 148,60 120,82 92,60" fill="#1e3a5f"/>
+<polygon points="300,20 350,60 300,100 250,60" fill="#d97706" stroke="#fde68a" stroke-width="2"/>
+<polygon points="300,38 328,60 300,82 272,60" fill="#1e3a5f"/>
+<polygon points="480,20 530,60 480,100 430,60" fill="#d97706" stroke="#fde68a" stroke-width="2"/>
+<polygon points="480,38 508,60 480,82 452,60" fill="#1e3a5f"/>
 </svg>
-<div class="cap">Иллюстрация 2: Традиционный геометрический узор арчинского шерстяного паласа</div>
+<div class="cap">Иллюстрация 2: Традиционный геометрический узор арчинского паласа</div>
 </div>
 
-<div class="img-box">
-<svg width="720" height="170" viewBox="0 0 720 170" xmlns="http://w3.org">
-<rect width="720" height="170" fill="#f1f5f9"/>
+<div class="pic">
+<svg width="600" height="130" viewBox="0 0 600 130">
+<rect width="600" height="130" fill="#f1f5f9"/>
+<rect x="40" y="75" width="220" height="45" fill="#64748b"/>
+<text x="150" y="102" font-size="11" fill="#fff" text-anchor="middle">1-й этаж сакли: хлев и кладовые</text>
+<rect x="40" y="30" width="170" height="45" fill="#94a3b8"/>
+<text x="125" y="57" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">2-й этаж: жилые комнаты</text>
+<polygon points="370,25 405,25 402,42 373,42" fill="#1c1917"/>
+<polygon points="365,55 410,55 418,110 357,110" fill="#1e293b"/>
+<text x="387" y="123" font-size="10" text-anchor="middle">Папаха и черкеска</text>
+<polygon points="485,35 515,35 520,65 480,65" fill="#991b1b"/>
+<polygon points="485,65 515,65 525,110 475,110" fill="#dc2626"/>
+<text x="500" y="123" font-size="10" text-anchor="middle">Чухта и платье</text>
+</svg>
+<div class="cap">Иллюстрация 3: Устройство каменной сакли и народного костюма</div>
+</div>
+</div>
+
+<div class="card" id="s3">
+<h2>3. Вероисповедание, праздники и обряды</h2>
+<p><b>Вероисповедание:</b> арчинцы исповедуют <b>ислам суннитского толка</b> (шафиитский мазхаб), утвердившийся в горах в X–XIV веках.</p>
+<p><b>Праздники:</b> у арчинцев <b>нет собственного календарного списка национальных праздников</b>, но они широко отмечают <b>Ураза-байрам</b> и <b>Курбан-байрам</b> (коллективная молитва, раздача мяса нуждающимся, угощение соседей), а также Новый год, День Победы, День единства народов Дагестана и летний <b>День села</b>.</p>
+<p><b>Обряды:</b> весенний <i>Праздник первой борозды</i> (ритуальная каша из злаков, скачки, борьба), <i>обряд вызова дождя</i> (моление о дожде и обливание водой ряженого в ветки юноши), обычай коллективной взаимопомощи <i>«бул»</i> (стройка дома или сенокос всем селом) и многодневные свадьбы с зурной и барабаном.</p>
+</div>
+
+<div class="card" id="s4">
+<h2>4. Фонология и морфология языка</h2>
+<p><b>Монодиалектность:</b> арчинский язык <b>не имеет диалектов</b> — жители всех семи сёл говорят одинаково.</p>
+<ul>
+<li><b>Фонологическая система (81 звук):</b> <b>70 согласных</b> (звонкие, глухие придыхательные, усиленные, смычно-гортанные, боковые, увулярные и фарингальные) и <b>11 гласных</b> (различаются по долготе и фарингализации).</li>
+<li><b>Морфологические категории:</b> <b>8 именных классов</b> (вместо 3 родов), около <b>16 падежей</b> и десятки пространственных форм (положение внутри, на, под, около предмета), <b>17 видо-временных форм</b>, <b>10 наклонений</b> и категория <b>заглазности</b>. Один глагол имеет <b>1 502 839 форм</b>.</li>
+<li><b>Факты:</b> слово <i>«ккъIваIмарчи»</i> («оспа») в транскрипции пишется 5 символами для одного звука; есть <b>особый счёт только для овец</b>; кириллический алфавит создан учёными МГУ в 2006 году.</li>
+</ul>
+
+<div class="pic">
+<svg width="600" height="120" viewBox="0 0 600 120">
+<rect width="600" height="120" fill="#f8fafc"/>
+<text x="15" y="32" font-size="12" font-weight="bold">Арчинский (81):</text>
+<rect x="130" y="18" width="380" height="20" fill="#1e3a5f"/><text x="320" y="32" font-size="11" fill="#fff" text-anchor="middle">70 согласных</text>
+<rect x="515" y="18" width="65" height="20" fill="#d97706"/><text x="547" y="32" font-size="10" fill="#fff" text-anchor="middle">11 гл.</text>
+<text x="15" y="64" font-size="12" font-weight="bold">Русский (42):</text>
+<rect x="130" y="50" width="195" height="20" fill="#64748b"/><text x="227" y="64" font-size="11" fill="#fff" text-anchor="middle">36 согласных</text>
+  
